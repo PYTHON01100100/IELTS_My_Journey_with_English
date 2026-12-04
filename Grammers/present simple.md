@@ -4,18 +4,30 @@
 
 ## Table of Contents
 1. [Introduction](#introduction)
-2. [What is Present Simple?](#what-is-present-simple)
-3. [Rules & Formation](#rules--formation)
-4. [Examples](#examples)
-5. [Common Uses](#common-uses)
-6. [Study Exercises](#study-exercises)
-7. [References](#references)
+2. [Session Summary](#session-summary)
+3. [What is Present Simple?](#what-is-present-simple)
+4. [Rules & Formation](#rules--formation)
+5. [Examples](#examples)
+6. [Paragraph Example](#paragraph-example)
+7. [Common Uses](#common-uses)
+8. [Study Exercises](#study-exercises)
+9. [References](#references)
 
 ---
 
 ## Introduction
 
 The **Present Simple** is one of the most important and frequently used tenses in English. It describes actions, states, and facts that are true in the present time. Whether you're learning English as a second language or teaching it to others, understanding Present Simple is fundamental to building strong communication skills.
+
+---
+
+## Session Summary
+
+This update added material from a study session covering:
+- More **facts/general truths** and **scheduled future events** examples.
+- **Rule 5**: the emphatic use of **do/does** in affirmative sentences (e.g. "I **do** play football every day").
+- **Rule 6**: the verb **"to be"** (am/is/are) — its affirmative, negative, and question forms, which don't use do/does.
+- A placeholder note that **auxiliary verbs** (will, be, do, have) as a full topic will get their own dedicated lesson in a future session.
 
 ---
 
@@ -113,21 +125,71 @@ When adding **-s** or **-es** to verbs, follow these rules:
 - play → **plays**
 - enjoy → **enjoys**
 
+### Rule 5: Emphatic "do/does" (Auxiliary Verb for Emphasis)
+
+> 📌 **ملاحظة (مكان محجوز):** الأفعال المساعدة الرئيسية في اللغة الإنجليزية هي **will, be, do, have**. سيتم شرحها بالتفصيل في درس/جلسة منفصلة لاحقًا (`auxiliary-verbs.md`). هنا نغطي فقط استخدام **do/does** كجزء من قواعد Present Simple.
+
+Besides negatives and questions (Rules 2 & 3), **do/does** can also appear in an **affirmative** sentence to add emphasis — stressed in speech to confirm something is true, especially when contradicting doubt.
+
+**Structure: Subject + do/does + base verb** (stressed when spoken)
+
+**Examples:**
+- I play football every day. (plain statement)
+- I **do** play football every day. (emphatic — "yes, really, every day")
+- I **don't** play football every day. (negative)
+- She eats fish every morning. (plain statement)
+- She **does** eat fish every morning. (emphatic)
+- She **does not** eat fish every morning. (negative)
+- **Do** I play football every day? (question)
+- **Does** she eat fish every morning? (question)
+
+### Rule 6: The Verb "To Be" (am / is / are)
+
+The verb **to be** is irregular: it does **not** use do/does for negatives or questions. "Not" attaches directly to the be-verb, and questions are formed by inverting the subject and the be-verb.
+
+| Subject | Affirmative | Negative | Question |
+|---------|-------------|----------|----------|
+| I | I am (I'm) | I am not (I'm not) | Am I...? |
+| He / She / It | He is (He's) | He is not (He isn't) | Is he...? |
+| You / We / They | They are (They're) | They are not (They aren't) | Are they...? |
+
+**Adjectives after "to be":** Words like **happy, fat, strong, tall, tired, hungry** are **adjectives** — they describe the subject, not actions. An adjective always needs a form of **be** (am/is/are) before it, and unlike verbs, an adjective **never changes form** (no -s for he/she/it).
+
+- ❌ He strongs. → ✅ He **is** strong.
+- ❌ They happys. → ✅ They **are** happy.
+
+**Examples:**
+- They are happy. (happy = adjective)
+- Are they happy?
+- They aren't happy. / Aren't they happy?
+- I am fat. (fat = adjective)
+- I'm not fat.
+- Am I fat?
+- He is strong. (strong = adjective)
+- He isn't strong.
+- Is he strong?
+
 ---
 
 ## Examples
 
 ### 1. Habits and Routines
 - I drink coffee every morning.
+- She drinks coffee in the morning.
 - She goes to the gym three times a week.
 - They watch TV after dinner.
 - He plays soccer on Saturdays.
+- The supermarket opens at 6 AM every morning.
 
 ### 2. Facts and General Truths
 - Water boils at 100 degrees Celsius.
+- Water freezes at 0°C.
 - The Earth revolves around the Sun.
+- Earth circles around the Sun.
+- The Sun is bigger than Earth.
 - Paris is the capital of France.
 - Cats are independent animals.
+- Horses are strong.
 
 ### 3. Permanent Situations
 - I live in New York.
@@ -137,7 +199,9 @@ When adding **-s** or **-es** to verbs, follow these rules:
 
 ### 4. Scheduled Future Events
 - The train leaves at 9 AM tomorrow.
+- The train arrives at 10 AM tomorrow.
 - The movie starts at 7 PM.
+- The movie starts at 7 PM tomorrow.
 - My flight departs in two hours.
 - The conference begins next Monday.
 
@@ -145,6 +209,104 @@ When adding **-s** or **-es** to verbs, follow these rules:
 - You mix the flour with sugar.
 - First, you add the eggs.
 - Then, you bake it for 30 minutes.
+
+### 6. Real-Life Example — My Weekday Routine (AI & Cloud Engineer, Riyadh)
+- I work as an AI engineer and a cloud engineer in Riyadh.
+- I work at SCCC (Saudi Cloud Computing Company), a subsidiary of stc.
+- I wake up at 4:30 AM, and I pray Fajr.
+- I take my shower, and then I drive my car to the metro station.
+- I go to the gym. I do cardio and muscle training, I swim, I take a steam bath, and I shower again.
+- I take the metro to the office.
+- I read books on my iPad, and I listen to podcasts on my phone.
+- After work, I take the metro again, and then I drive my car home.
+- I play GTA 6 on my PS5.
+- I browse YouTube and X for about an hour.
+
+### 7. Real-Life Example — My Weekend Routine
+- I upskill myself in cloud computing and AI.
+- I contribute to Namma, an Arabic NLP project.
+- I play Hollow Knight: Silksong.
+- I pray Jumu'ah.
+
+### 8. Emphatic "do/does" vs. Plain and Negative
+- I play football every day. → I **do** play football every day. → I **don't** play football every day.
+- She eats fish every morning. → She **does** eat fish every morning. → She **does not** eat fish every morning.
+- **Do** I play football every day?
+- **Does** she eat fish every morning?
+- I **do** watch a movie every night.
+- He **does** watch a movie.
+- The cat **does** like milk.
+- He **does** play basketball. → He **does not** play basketball.
+- I **do not** drink coffee.
+- **Does** the cat like milk?
+- She **does** love her friend.
+
+### 9. The Verb "To Be" (am / is / are)
+- They are happy. → Are they happy? → They aren't happy. / Aren't they happy?
+- I am fat. → I'm not fat. → Am I fat?
+- He is strong. → He isn't strong. → Is he strong?
+- They are short. → They are not short.
+- Jack is happy. → Jack is not happy.
+- The students are loud. → The students are not loud. → Are the students loud?
+- I am not tall. → Am I tall?
+- He is not strong.
+- It is not fast.
+
+### 10. Subject-Verb Agreement Drill
+- I drink coffee for breakfast.
+- You drink coffee for breakfast.
+- We drink coffee for breakfast.
+- They drink coffee for breakfast.
+- He drinks coffee for breakfast.
+- She drinks coffee for breakfast.
+- The cat drinks milk.
+- I play. / You play. / We play. / They play.
+- He plays. / She plays.
+- It plays.
+
+### 11. Present Simple in Movies — Real-World Examples
+
+🎬 Video: https://youtu.be/Q1Vv-L47xh8
+
+- "No, it actually **looks** wonderful." — *Yogi Bear*
+- "Everybody **hates** me now." — *Full Metal Jacket*
+- "Everybody **wants** to be us." — *The Devil Wears Prada*
+- "Lucy **does** the same thing everyday." — *50 First Dates*
+- "But she **learns** fast." — *Léon: The Professional*
+- "Sometimes, I **dream** of saving the world." — *Mr. Robot*
+- "I **need** your advice." — *Anna Karenina*
+- "We **think** too much and **feel** too little." — *The Great Dictator*
+- "I just **wanna** lay in my bed." — *The Lazy Song*
+- "Money **does not make** me happy." — Stefan Sagmeister
+- "The ability to speak **does not make** you intelligent." — *Star Wars: Episode I – The Phantom Menace*
+- "I **don't wanna run** anymore." — *Sherlock Holmes*
+- "I **don't wanna see** you again." — *City of Angels*
+- "But I **don't want** to be in a relationship." — *How I Met Your Mother*
+- "**Does** anyone want my ice-cream?" — *Little Miss Sunshine*
+- "**Do** you trust me? — I **do**." — *Far from the Madding Crowd*
+- "**Do** you remember her?" — *Oblivion*
+- "**Do** you know who I am?" — *The Departed*
+- "**Do** you love me?" — *50 First Dates*
+- "How **do** I look?" — *Breakfast at Tiffany's*
+- "Why **do** you read so much?" — *Game of Thrones*
+
+**Grammar notes from these quotes:**
+
+> ❓ **Why "looks," not "look," in "it actually looks wonderful"?**
+> The subject is **it**, which is third-person singular — just like he/she/it — so the verb takes **-s**: it **looks**.
+
+> ❓ **Why does "everybody" take -s in "Everybody hates me now"?**
+> **Everybody** (like everyone, somebody, nobody) is grammatically **singular**, even though it refers to many people. It's treated as "he/she/it," so the verb gets **-s**: everybody **hates**.
+
+> 📝 **IELTS note on "wanna":** "Wanna" is an informal spoken contraction of **want to** ("I wanna lay in my bed," "I don't wanna run"). It's fine in song lyrics, movies, and casual speech, but **never use it in IELTS Writing or formal Speaking** — always write/say **want to**.
+
+---
+
+## Paragraph Example
+
+**Topic: My Routine as an AI & Cloud Engineer in Riyadh**
+
+"I work as an AI engineer and a cloud engineer in Riyadh. I work at SCCC (Saudi Cloud Computing Company), a subsidiary of stc. On a typical day, I wake up at 4:30 AM, and I pray Fajr. I take my shower, and then I drive my car to the metro station. I go to the gym, where I do cardio and muscle training, swim, take a steam bath, and shower again. I take the metro to the office, and I read books on my iPad or listen to podcasts on my phone along the way. After work, I take the metro again, and then I drive my car home. I play GTA 6 on my PS5, and I browse YouTube and X for about an hour. On weekends, I upskill myself in cloud computing and AI, I contribute to Namma, an Arabic NLP project, I play Hollow Knight: Silksong, and I pray Jumu'ah."
 
 ---
 
@@ -348,6 +510,9 @@ Write a short paragraph (50-80 words) describing your daily routine using Presen
 
 **Example:**
 "I wake up at 7 AM every morning. I drink coffee and read the news. Then, I go to work by bus. I work as a software engineer. I don't eat lunch at the office; I prefer to eat at home. After work, I exercise or read books. I go to bed around 11 PM."
+
+**My real example:**
+"I wake up at 4:30 AM. I pray Fajr. I take my shower. I drive my car to the metro station. I take the metro to the gym. I do cardio and muscle training, I swim, I take a steam bath, and I take a shower again. I take the metro to the office. I have my lunch break. I finish work at 6 PM. I take the metro again, and then I drive my car home. I eat my dinner. I go to sleep."
 
 **Your turn:**
 _________________________________________________________________

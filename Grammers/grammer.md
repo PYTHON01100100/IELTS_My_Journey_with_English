@@ -9,9 +9,10 @@
 2. [What is \[Topic\]?](#what-is-topic)
 3. [Rules & Formation](#rules--formation)
 4. [Examples](#examples)
-5. [Common Uses](#common-uses)
-6. [Study Exercises](#study-exercises)
-7. [References](#references)
+5. [Paragraph Example](#paragraph-example)
+6. [Common Uses](#common-uses)
+7. [Study Exercises](#study-exercises)
+8. [References](#references)
 
 ---
 
@@ -78,6 +79,14 @@ _Any spelling or irregular-form rules (e.g. -s/-es rules, irregular past forms).
 
 ### 3. [Use case 3]
 -
+
+---
+
+## Paragraph Example
+
+_A short, connected paragraph (not a bullet list) that uses this tense/topic naturally, ideally about a real topic (a routine, a place, an opinion) rather than disconnected sentences. This is what the lesson should leave the learner able to produce._
+
+"..."
 
 ---
 

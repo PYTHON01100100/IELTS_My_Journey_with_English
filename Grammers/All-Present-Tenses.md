@@ -8,9 +8,10 @@
 3. [What are the Present Tenses?](#what-are-the-present-tenses)
 4. [Rules & Formation](#rules--formation)
 5. [Examples](#examples)
-6. [Common Uses](#common-uses)
-7. [Study Exercises](#study-exercises)
-8. [References](#references)
+6. [Paragraph Example](#paragraph-example)
+7. [Common Uses](#common-uses)
+8. [Study Exercises](#study-exercises)
+9. [References](#references)
 
 ---
 
@@ -153,6 +154,14 @@ A present tense expresses an action, state, or habit viewed from the point of "n
 
 ### Present Perfect vs. Present Perfect Continuous
 - I **have read** three books this month. (focus on the completed result / quantity) vs. I **have been reading** this book for a week. (focus on the ongoing duration)
+
+---
+
+## Paragraph Example
+
+**Topic: My English Learning Journey**
+
+"I work as an AI and cloud engineer in Riyadh, and I study English every day to keep improving (**Present Simple** — habit). Right now, I am writing this paragraph to practice all four present tenses together (**Present Continuous** — happening now). I have studied English for several years (**Present Perfect** — experience, no exact time). Recently, I have been practicing speaking out loud every morning before work (**Present Perfect Continuous** — ongoing duration). Each tense answers a different question about the same topic: what I usually do, what I am doing right now, what I have achieved overall, and how long I have been doing it."
 
 ---
 
