@@ -142,6 +142,17 @@ A present tense expresses an action, state, or habit viewed from the point of "n
 - Duration of an action that is still happening — "I have been waiting for an hour."
 - An action that recently stopped but has a visible present result — "I'm tired because I have been running."
 
+### 5. WH-Questions Across the Four Present Tenses
+
+**Structure: WH-word + auxiliary + Subject + (been +) verb?**
+
+| Tense | WH-Question |
+|-------|-------------|
+| Present Simple | **Why** do you study English? |
+| Present Continuous | **What** are you doing right now? |
+| Present Perfect | **How long** have you studied English? |
+| Present Perfect Continuous | **How long** have you been studying English? |
+
 ---
 
 ## Examples

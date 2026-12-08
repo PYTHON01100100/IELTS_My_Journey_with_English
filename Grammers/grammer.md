@@ -67,6 +67,13 @@ _One precise sentence defining the form and core meaning._
 
 _Any spelling or irregular-form rules (e.g. -s/-es rules, irregular past forms)._
 
+### Rule 5: WH-Questions
+
+**Structure: WH-word + [auxiliary from Rule 3] + Subject + verb?**
+
+**Examples:**
+-
+
 ---
 
 ## Examples

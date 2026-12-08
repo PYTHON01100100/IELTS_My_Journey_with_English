@@ -169,6 +169,19 @@ The verb **to be** is irregular: it does **not** use do/does for negatives or qu
 - He isn't strong.
 - Is he strong?
 
+### Rule 7: WH-Questions with Do/Does
+
+**Structure: WH-word + do/does + Subject + base verb?**
+
+**Examples:**
+- **Why** do you study English?
+- **What** does she do every day?
+- **Where** do they live?
+- **When** does the train leave?
+- **How** do you feel?
+- **Who** do you work with?
+- **How often** does he go to the gym?
+
 ---
 
 ## Examples
@@ -252,7 +265,15 @@ The verb **to be** is irregular: it does **not** use do/does for negatives or qu
 - He is not strong.
 - It is not fast.
 
-### 10. Subject-Verb Agreement Drill
+### 10. WH-Questions with Do/Does
+- Why do you study English?
+- What does she do every day?
+- Where do they live?
+- When does the train leave?
+- How do you feel?
+- Who do you work with?
+
+### 11. Subject-Verb Agreement Drill
 - I drink coffee for breakfast.
 - You drink coffee for breakfast.
 - We drink coffee for breakfast.
@@ -264,7 +285,7 @@ The verb **to be** is irregular: it does **not** use do/does for negatives or qu
 - He plays. / She plays.
 - It plays.
 
-### 11. Present Simple in Movies — Real-World Examples
+### 12. Present Simple in Movies — Real-World Examples
 
 🎬 Video: https://youtu.be/Q1Vv-L47xh8
 
