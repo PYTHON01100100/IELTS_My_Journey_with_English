@@ -304,9 +304,21 @@ The verb **to be** is irregular: it does **not** use do/does for negatives or qu
 
 ## Paragraph Example
 
-**Topic: My Routine as an AI & Cloud Engineer in Riyadh**
+### Topic A: My Routine as an AI & Cloud Engineer in Riyadh
 
 "I work as an AI engineer and a cloud engineer in Riyadh. I work at SCCC (Saudi Cloud Computing Company), a subsidiary of stc. On a typical day, I wake up at 4:30 AM, and I pray Fajr. I take my shower, and then I drive my car to the metro station. I go to the gym, where I do cardio and muscle training, swim, take a steam bath, and shower again. I take the metro to the office, and I read books on my iPad or listen to podcasts on my phone along the way. After work, I take the metro again, and then I drive my car home. I play GTA 6 on my PS5, and I browse YouTube and X for about an hour. On weekends, I upskill myself in cloud computing and AI, I contribute to Namma, an Arabic NLP project, I play Hollow Knight: Silksong, and I pray Jumu'ah."
+
+### Topic B: Technology in Modern Society (Academic / IELTS Vocabulary)
+
+"Technology **plays a pivotal role** in **contemporary** society. It **facilitates** communication across vast distances and **enables** instant access to information on virtually any subject. Many industries **rely heavily** on automation, which **significantly boosts** productivity and reduces human error. However, this **growing dependence** also **raises concerns** about privacy and job security. Despite these drawbacks, technology **remains** an **indispensable** part of daily life, and most experts **agree** that its benefits **outweigh** its risks when it is used responsibly."
+
+**Academic vocabulary used**: plays a pivotal role, contemporary, facilitates, enables, rely heavily, significantly boosts, growing dependence, raises concerns, indispensable, outweigh.
+
+### Topic C: Healthy Habits (Another Topic)
+
+"A healthy lifestyle **requires** more than just **occasional** exercise. Nutritionists **recommend** that people **consume** a balanced diet rich in fruits, vegetables, and whole grains. Regular physical activity **strengthens** the body and **reduces** the risk of chronic illness, while adequate sleep **restores** energy and **improves** concentration. Unfortunately, many people **underestimate** the importance of these habits until health problems **arise**. Establishing a consistent routine **ultimately** **contributes** to both physical and mental wellbeing."
+
+**Academic vocabulary used**: requires, occasional, recommend, consume, strengthens, reduces, restores, underestimate, arise, contributes.
 
 ---
 

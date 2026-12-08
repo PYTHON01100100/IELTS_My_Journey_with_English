@@ -159,9 +159,21 @@ A present tense expresses an action, state, or habit viewed from the point of "n
 
 ## Paragraph Example
 
-**Topic: My English Learning Journey**
+### Topic A: My English Learning Journey
 
 "I work as an AI and cloud engineer in Riyadh, and I study English every day to keep improving (**Present Simple** — habit). Right now, I am writing this paragraph to practice all four present tenses together (**Present Continuous** — happening now). I have studied English for several years (**Present Perfect** — experience, no exact time). Recently, I have been practicing speaking out loud every morning before work (**Present Perfect Continuous** — ongoing duration). Each tense answers a different question about the same topic: what I usually do, what I am doing right now, what I have achieved overall, and how long I have been doing it."
+
+### Topic B: Climate Change Awareness (Academic / IELTS Vocabulary)
+
+"Climate change **remains** one of the most **pressing** issues of our time (**Present Simple** — general truth/fact). Scientists **are currently investigating** its long-term **implications** for ecosystems worldwide (**Present Continuous** — happening now). Researchers **have conducted** numerous studies **documenting** rising global temperatures over the past century (**Present Perfect** — experience/result). In recent years, governments **have been implementing** stricter environmental regulations in response to mounting public pressure (**Present Perfect Continuous** — ongoing duration)."
+
+**Academic vocabulary used**: remains, pressing, are currently investigating, implications, have conducted, documenting, have been implementing, mounting.
+
+### Topic C: Lifelong Learning (Another Topic)
+
+"Education **does not end** when formal schooling **finishes** (**Present Simple** — general truth). Many professionals **are continuously acquiring** new skills to **remain competitive** in a rapidly changing job market (**Present Continuous** — happening now). Numerous studies **have shown** that continuous learning **enhances** cognitive flexibility and career prospects (**Present Perfect** — result/experience). Increasingly, companies **have been investing** in employee training programmes to **keep pace with** technological change (**Present Perfect Continuous** — ongoing duration)."
+
+**Academic vocabulary used**: does not end, are continuously acquiring, remain competitive, have shown, enhances, cognitive flexibility, have been investing, keep pace with.
 
 ---
 

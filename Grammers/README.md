@@ -8,4 +8,5 @@ Every lesson in this folder follows the standard structure in [`grammer.md`](./g
 | Present Simple | [`present simple.md`](./present%20simple.md) |
 | All Present Tenses (Simple, Continuous, Perfect, Perfect Continuous) | [`All-Present-Tenses.md`](./All-Present-Tenses.md) |
 | Articles (a / an / the) | [`a-an-the.md`](./a-an-the.md) |
+| Past Simple | [`past simple.md`](./past%20simple.md) |
 
