@@ -1,6 +1,12 @@
 # English for Career Development (ECD-2026-4)
 
-> Summarized from the official [`English for Career Development Q4 2026 Syllabus.pdf`](./English%20for%20Career%20Development%20Q4%202026%20Syllabus.pdf) (October 5 – December 28, 2026), developed by the University of Pennsylvania and adapted by FHI 360 for OPEN, sponsored by the U.S. Department of State. Licensed CC BY 4.0. See that file for the full source document.
+> Summarized from the official [`English for Career Development Q4 2026 Syllabus.pdf`](./2-Course%20Overview%20and%20Syllabus/English%20for%20Career%20Development%20Q4%202026%20Syllabus.pdf) (October 5 – December 28, 2026), developed by the University of Pennsylvania and adapted by FHI 360 for OPEN, sponsored by the U.S. Department of State. Licensed CC BY 4.0. See that file for the full source document.
+
+## Course Folder Contents
+
+- [`1- OPEN MOOC Orientation Module/`](./1-%20OPEN%20MOOC%20Orientation%20Module/) — optional Canvas orientation lessons; see [`summary.md`](./1-%20OPEN%20MOOC%20Orientation%20Module/summary.md) for a condensed write-up.
+- [`2-Course Overview and Syllabus/`](./2-Course%20Overview%20and%20Syllabus/) — the official course overview and full syllabus PDF.
+- [`Module 1 Job Search Overview/`](./Module%201%20Job%20Search%20Overview/) — Module 1 packet and overview/to-do list for "Entering the Job Market."
 
 ## Description
 Designed for high-beginner to low-intermediate non-native English speakers. Guides learners through the U.S. job application process while expanding vocabulary and language skills, and helps explore a global career path.

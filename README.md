@@ -157,6 +157,11 @@ These are universally useful and **completely free**:
 - **[Cambridge Dictionary](https://dictionary.cambridge.org/)** — Best free English dictionary.
 - **[Grammarly](https://www.grammarly.com/)** — Free writing assistant.
 
+### 🇬🇧 British Council — LearnEnglish
+- **[Online English Level Test](https://learnenglish.britishcouncil.org/english-levels/online-english-level-test)** — Free test to find your CEFR level (A1–C2) before picking a starting point.
+- **[Free Resources (General)](https://learnenglish.britishcouncil.org/free-resources/general)** — Grammar, vocabulary, listening, reading, writing, and speaking practice, all free.
+- **[Online Courses](https://learnenglish.britishcouncil.org/online-courses)** — Structured, self-paced courses from beginner to advanced.
+
 ### 🎯 IELTS-Specific
 - **[Official IELTS Website](https://www.ielts.org/)** — Sample tests and official info.
 - **[British Council IELTS Prep](https://takeielts.britishcouncil.org/take-ielts/prepare)** — Free preparation materials.
