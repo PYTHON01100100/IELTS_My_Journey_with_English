@@ -7,6 +7,7 @@
 - [`1- OPEN MOOC Orientation Module/`](./1-%20OPEN%20MOOC%20Orientation%20Module/) — optional Canvas orientation lessons; see [`summary.md`](./1-%20OPEN%20MOOC%20Orientation%20Module/summary.md) for a condensed write-up.
 - [`2-Course Overview and Syllabus/`](./2-Course%20Overview%20and%20Syllabus/) — the official course overview and full syllabus PDF.
 - [`Module 1 Job Search Overview/`](./Module%201%20Job%20Search%20Overview/) — Module 1 packet and overview/to-do list for "Entering the Job Market."
+- [`Module 2 Overview and To-Do List/`](./Module%202%20Overview%20and%20To-Do%20List/) — Module 2 packet and overview/to-do list for "Writing a Resume."
 
 ## Description
 Designed for high-beginner to low-intermediate non-native English speakers. Guides learners through the U.S. job application process while expanding vocabulary and language skills, and helps explore a global career path.

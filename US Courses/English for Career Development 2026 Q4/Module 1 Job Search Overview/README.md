@@ -20,3 +20,6 @@
 - [Language Focus: Vocabulary and Word Forms](https://youtu.be/Eq65TN5at7E)
 - [Choosing the Job that's the Best Fit for You](https://youtu.be/XTue5cstSNY)
 - [Language Focus: Verb Tenses — Present vs. Present Progressive](https://youtu.be/YWSo9B5ehyc)
+- [Understanding Job Descriptions: Reading a Job Advertisement](https://youtu.be/FB-U5VZMFF8)
+- [Language Focus: Phrases to Compare Similarities](https://youtu.be/CYqnqm0F8kY)
+- [Language Focus: Phrases to Contrast Differences](https://www.youtube.com/watch?v=E5JuuAzp7jY)

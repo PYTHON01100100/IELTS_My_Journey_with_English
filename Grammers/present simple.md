@@ -602,6 +602,10 @@ _________________________________________________________________
    - Clear native speaker explanation with practical examples
    - https://youtu.be/Z19NAX_gWxI
 
+2. **Language Focus: Verb Tenses — Present vs. Present Progressive**
+   - From the OPEN "English for Career Development" MOOC, Module 1
+   - https://youtu.be/YWSo9B5ehyc
+
 ---
 
 ## Key Takeaways
