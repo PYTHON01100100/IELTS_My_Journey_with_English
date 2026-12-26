@@ -17,6 +17,7 @@
 - [Module 3 Task 11 Answering Supplemental Questions on Job Applications](./Module%203%20Task%2011%20Answering%20Supplemental%20Questions%20on%20Job%20Applications/)
 - [Module 3 Task 12 Different Cultures, Different Communication Styles](./Module%203%20Task%2012%20Different%20Cultures%2C%20Different%20Communication%20Styles/)
 - [Module 3 Task 13 Using AI to Improve Your Writing](./Module%203%20Task%2013%20Using%20AI%20to%20Improve%20Your%20Writing/)
+- [Module 3 Optional Task: Are You the Right Person for the Job?](./Module%203%20Optional%20Task%20Are%20You%20the%20Right%20Person%20for%20the%20Job/)
 - [Module 3 Quiz 1 Vocabulary Check: Letter Format](./Module%203%20Quiz%201%20Vocabulary%20Check%20Letter%20Format/)
 - [Module 3 Quiz 3: How Do I Write A Cover Letter](./Module%203%20Quiz%203%20How%20Do%20I%20Write%20A%20Cover%20Letter/)
 
