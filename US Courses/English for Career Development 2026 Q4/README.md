@@ -10,6 +10,8 @@
 - [`Module 2 Overview and To-Do List/`](./Module%202%20Overview%20and%20To-Do%20List/) — Module 2 packet and overview/to-do list for "Writing a Resume."
 - [`Module 3 Overview and To Do List/`](./Module%203%20Overview%20and%20To%20Do%20List/) — Module 3 packet and overview/to-do list for "Writing a Cover Letter."
 - [`Module 4 Overview and To-Do List/`](./Module%204%20Overview%20and%20To-Do%20List/) — Module 4 packet and overview/to-do list for "Developing Your Professional Network."
+- [`Module 5 Overview and To Do List/`](./Module%205%20Overview%20and%20To%20Do%20List/) — Module 5 packet and overview/to-do list for "Interviewing for a Job."
+- [`English for Career Development Resources/`](./English%20for%20Career%20Development%20Resources/) — master list of all course videos, transcripts, and documents.
 
 ## Description
 Designed for high-beginner to low-intermediate non-native English speakers. Guides learners through the U.S. job application process while expanding vocabulary and language skills, and helps explore a global career path.
