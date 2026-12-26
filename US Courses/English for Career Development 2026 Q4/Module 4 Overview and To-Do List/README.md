@@ -14,3 +14,4 @@
 
 - [What is Networking?](https://youtu.be/Ja01isyUvk0)
 - [Making Small Talk](https://youtu.be/76zFzCNtqic)
+- [Networking Elevator Speech: What to Say When Networking](https://youtu.be/bEzRDIVA0t8)
