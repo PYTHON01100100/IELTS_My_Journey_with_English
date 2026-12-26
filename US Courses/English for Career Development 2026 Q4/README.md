@@ -8,6 +8,8 @@
 - [`2-Course Overview and Syllabus/`](./2-Course%20Overview%20and%20Syllabus/) — the official course overview and full syllabus PDF.
 - [`Module 1 Job Search Overview/`](./Module%201%20Job%20Search%20Overview/) — Module 1 packet and overview/to-do list for "Entering the Job Market."
 - [`Module 2 Overview and To-Do List/`](./Module%202%20Overview%20and%20To-Do%20List/) — Module 2 packet and overview/to-do list for "Writing a Resume."
+- [`Module 3 Overview and To Do List/`](./Module%203%20Overview%20and%20To%20Do%20List/) — Module 3 packet and overview/to-do list for "Writing a Cover Letter."
+- [`Module 4 Overview and To-Do List/`](./Module%204%20Overview%20and%20To-Do%20List/) — Module 4 packet and overview/to-do list for "Developing Your Professional Network."
 
 ## Description
 Designed for high-beginner to low-intermediate non-native English speakers. Guides learners through the U.S. job application process while expanding vocabulary and language skills, and helps explore a global career path.
