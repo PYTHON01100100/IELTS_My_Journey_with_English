@@ -22,11 +22,13 @@ Designed for non-native English speakers interested in improving their language 
 
 | # | Module | Focus | Approx. Time |
 |---|--------|-------|---------------|
-| 1 | Becoming an Entrepreneur | Core vocabulary, reading strategies, product descriptions, entrepreneurs vs. small business owners, pros/cons of entrepreneurship | ~330 min |
-| 2 | Identifying an Opportunity | Market research steps, listening strategies, survey/question creation, data collection & evaluation | ~255 min |
-| 3 | Creating a Business Plan, Part 1 (Product & Marketing) | Business plan basics, intensifiers/degree complements, marketing vocabulary and plan writing | ~210 min |
-| 4 | Creating a Business Plan, Part 2 (Financials & Executive Summary) | Financial statements, start-up costs, revenue/cost projections, executive summary | ~150 min |
-| 5 | Attracting Investors and Obtaining Financial Support | Bootstrapping, debt/equity financing, crowdfunding, making a persuasive pitch | ~315 min |
+| 1 | [Becoming an Entrepreneur](./Module%201%20Overview/) | Core vocabulary, reading strategies, product descriptions, entrepreneurs vs. small business owners, pros/cons of entrepreneurship | ~330 min |
+| 2 | [Identifying an Opportunity](./Module%202%20Overview/) | Market research steps, listening strategies, survey/question creation, data collection & evaluation | ~255 min |
+| 3 | [Creating a Business Plan, Part 1 (Product & Marketing)](./Module%203%20Overview/) | Business plan basics, intensifiers/degree complements, marketing vocabulary and plan writing | ~210 min |
+| 4 | [Creating a Business Plan, Part 2 (Financials & Executive Summary)](./Module%204%20Overview/) | Financial statements, start-up costs, revenue/cost projections, executive summary | ~150 min |
+| 5 | [Attracting Investors and Obtaining Financial Support](./Module%205%20Overview/) | Bootstrapping, debt/equity financing, crowdfunding, making a persuasive pitch | ~315 min |
+
+See also: [English for Business and Entrepreneurship Resources](./English%20for%20Business%20and%20Entrepreneurship%20Resources/) — master list of all course videos, transcripts, and documents.
 
 ## Discussion Board Core Principles (CEFR level: high beginner / low intermediate, ~B1)
 1. Respond in an encouraging and supportive tone.
