@@ -11,7 +11,9 @@
 - [Module 5 Task 4 Answering Typical Interview Questions](./Module%205%20Task%204%20Answering%20Typical%20Interview%20Questions/)
 - [Module 5 Task 6 Language Focus: Asking for Clarification in an Interview](./Module%205%20Task%206%20Language%20Focus%20Asking%20for%20Clarification%20in%20an%20Interview/)
 - [Module 5 Task 7 OPEN Alumni Voices: Prepare with Purpose](./Module%205%20Task%207%20OPEN%20Alumni%20Voices%20Prepare%20with%20Purpose/)
+- [Module 5 Task 8 What Advice Would You Give](./Module%205%20Task%208%20What%20Advice%20Would%20You%20Give/)
 - [Module 5 Task 9 OPEN Alumni Voices: Managing Interview Stress](./Module%205%20Task%209%20OPEN%20Alumni%20Voices%20Managing%20Interview%20Stress/)
+- [Module 5 Task 10 Open Response to an Interview Question (Optional)](./Module%205%20Task%2010%20Open%20Response%20to%20an%20Interview%20Question%20(OPTIONAL)/)
 - [Module 5 Task 11 Writing a Thank-You Letter After the Interview](./Module%205%20Task%2011%20Writing%20a%20Thank-You%20Letter%20After%20the%20Interview/)
 
 ## Videos
